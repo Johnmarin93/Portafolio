@@ -42,10 +42,10 @@
             </a>
             <!-- Botón Descargar CV -->
             <a
-              href="../assets/documentos/CV_John_Marin.pdf"
+              href="../assets/documentos/CV_John_Marin_3011B.pdf"
               class="btn btn-social btn-cv"
               title="Descargar Currículum"
-              download="CV_John_Marin.pdf"
+              download="CV_John_Marin_3011B.pdf"
             >
               <img src="../assets/iconos/cv.png" alt="CV" class="btn-custom-icon" />
               <span>Descargar CV</span>
