@@ -3,7 +3,7 @@
     <div class="container d-flex flex-column">
       <div class="row flex-grow-1 align-items-end flex-column-reverse flex-md-row gx-5 gy-4">
         <div class="col-12 col-md-7 text-center text-md-start pt-5 pb-md-4">
-          <p class="hero-greeting text-uppercase">Soy desarrollador full stack</p>
+          <p class="hero-greeting text-uppercase">Soy desarrollador</p>
           <h1 class="hero-name">Hola, soy John</h1>
           <h2 class="hero-tagline">Desarrollo software robusto y experiencias interactivas.</h2>
           <p class="hero-description">
