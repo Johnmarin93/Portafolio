@@ -40,13 +40,8 @@
               <img src="../assets/iconos/github.png" alt="GitHub" class="btn-custom-icon" />
               <span>GitHub</span>
             </a>
-            <!-- Botón Descargar CV -->
-            <a
-              href="../assets/documentos/CV_John_Marin_3011B.pdf"
-              class="btn btn-social btn-cv"
-              title="Descargar Currículum"
-              download="CV_John_Marin_3011B.pdf"
-            >
+
+            <a :href="cvPdf" class="btn btn-social btn-cv" download="CV_John_Marin_3011B.pdf">
               <img src="../assets/iconos/cv.png" alt="CV" class="btn-custom-icon" />
               <span>Descargar CV</span>
             </a>
@@ -61,7 +56,9 @@
   </section>
 </template>
 
-<script setup></script>
+<script setup>
+import cvPdf from '../assets/documentos/CV_John_Marin_3011B.pdf'
+</script>
 
 <style scoped>
 .hero-section {
